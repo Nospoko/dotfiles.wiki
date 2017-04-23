@@ -16,3 +16,13 @@ Make ubuntu sleep on power-buttin
 Uber haxor fix python lame indentation fuckup:
 
     :%s/^\s*/&&/g
+
+`ipython profile create`
+Then include these lines in ~/.ipython/profile_default/ipython_config.py:
+
+    c.InteractiveShellApp.exec_lines = []
+    c.InteractiveShellApp.exec_lines.append('%load_ext autoreload')
+    c.InteractiveShellApp.exec_lines.append('%autoreload 2')
+As well as an optional warning in case you need to take advantage of compiled Python code in .pyc files:
+
+`c.InteractiveShellApp.exec_lines.append('print "Warning: disable autoreload in ipython_config.py to improve performance." ')`
