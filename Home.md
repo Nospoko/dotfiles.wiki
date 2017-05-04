@@ -1,5 +1,7 @@
 CTRL+SHIFT+u ubuntu qt-creator problem: http://superuser.com/a/670910
 
+`Go to Language Support on System Settings and change the Keyboard input method system to none`
+
 
 
 Make ubuntu sleep on power-buttin
