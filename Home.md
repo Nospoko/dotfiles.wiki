@@ -28,3 +28,6 @@ Then include these lines in ~/.ipython/profile_default/ipython_config.py:
 As well as an optional warning in case you need to take advantage of compiled Python code in .pyc files:
 
 `c.InteractiveShellApp.exec_lines.append('print "Warning: disable autoreload in ipython_config.py to improve performance." ')`
+
+Install PyQt5
+    sudo pip install python-qt5
