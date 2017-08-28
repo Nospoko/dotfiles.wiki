@@ -30,4 +30,5 @@ As well as an optional warning in case you need to take advantage of compiled Py
 `c.InteractiveShellApp.exec_lines.append('print "Warning: disable autoreload in ipython_config.py to improve performance." ')`
 
 Install PyQt5
-    sudo pip install python-qt5
+
+    sudo apt-get install python-pyqt5
